@@ -2,6 +2,8 @@ Welcome to the Booper wiki!
 
 ## Development progress
 
+Development is just starting! Open up an issue on this repo if you'd like to help.
+
 ## Protocol notes
 
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
