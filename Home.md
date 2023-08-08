@@ -20,7 +20,7 @@ IDE:
 * Library: [arduino-canhacker-master_modified](https://github.com/blopker/candu/blob/main/arduino-canhacker-master_modified.zip) (modified to add the library.properties file required by Arduino Web Editor)
 
 Data Capture tool:
-* Canhacker
+* Canhacker (local copy stored [here](https://github.com/blopker/candu/blob/main/Canhacker%20v2.00.01.zip).. it's older but predictable and works with the instructions)
 
 
 ## Protocol notes
