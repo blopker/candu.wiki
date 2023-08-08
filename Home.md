@@ -6,6 +6,15 @@ Development is just starting! Open up an issue on this repo if you'd like to hel
 
 Currently, we are working to reverse engineer the CAN bus protocols on the bike. You'll need a CAN to USB device like this: https://openlightlabs.com/products/canable-pro-1-1-isolated-usb-to-can-adapter
 
+## Prototype Setups
+
+### Prototype 1 - Arduino / MCP2515
+
+Bill of Materials:
+* Arduino Uno R3 ([Amazon](https://www.amazon.com/SunFounder-Board-Arduino-ATMEGA328P-ATMEGA16U2/dp/B08353DL5P))
+* MCP2515 ([Amazon](https://www.amazon.com/dp/B07J9KZ4L4))
+
+
 ## Protocol notes
 
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
@@ -14,10 +23,7 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
 
 What hardware should we use? Some options: Arduino with a CAN shield, or a ESP32 using TWAI if feasible.
 
-### Prototype 1 - Arduino / MCP2515
 
-* Arduino Uno R3 ([Amazon](https://www.amazon.com/SunFounder-Board-Arduino-ATMEGA328P-ATMEGA16U2/dp/B08353DL5P))
-* MCP2515 ([Amazon](https://www.amazon.com/dp/B07J9KZ4L4))
 
 
 
