@@ -14,6 +14,10 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
 
 What hardware should we use? Some options: Arduino with a CAN shield, or a ESP32 using TWAI if feasible.
 
+<h2>Prototypes</h2>
+
+
+
 ## Software notes
 
 Programming will likely be in C, or MicroPython if we can get it working.
