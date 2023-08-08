@@ -14,7 +14,10 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
 
 What hardware should we use? Some options: Arduino with a CAN shield, or a ESP32 using TWAI if feasible.
 
-### Prototypes
+### Prototype 1 - Arduino / MCP2515
+
+* Arduino Uno R3
+* MCP2515 ([Amazon](https://www.amazon.com/SunFounder-Board-Arduino-ATMEGA328P-ATMEGA16U2/dp/B08353DL5P))
 
 
 
