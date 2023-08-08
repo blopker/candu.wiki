@@ -15,7 +15,7 @@ Hardware:
 * MCP2515 ([Amazon](https://www.amazon.com/dp/B07J9KZ4L4))
 
 IDE:
-* Arduino Web Editor ([link)](https://create.arduino.cc/editor)
+* Arduino Web Editor ([link](https://create.arduino.cc/editor))
 * Library: [arduino-mcp2515](https://github.com/blopker/candu/blob/main/arduino-mcp2515-master.zip)
 * Library: [arduino-canhacker-master_modified](https://github.com/blopker/candu/blob/main/arduino-canhacker-master_modified.zip) (modified to add the library.properties file required by Arduino Web Editor)
 
