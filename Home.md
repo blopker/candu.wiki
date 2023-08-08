@@ -16,8 +16,8 @@ What hardware should we use? Some options: Arduino with a CAN shield, or a ESP32
 
 ### Prototype 1 - Arduino / MCP2515
 
-* Arduino Uno R3
-* MCP2515 ([Amazon](https://www.amazon.com/SunFounder-Board-Arduino-ATMEGA328P-ATMEGA16U2/dp/B08353DL5P))
+* Arduino Uno R3 ([Amazon](https://www.amazon.com/SunFounder-Board-Arduino-ATMEGA328P-ATMEGA16U2/dp/B08353DL5P))
+* MCP2515 ([Amazon](https://www.amazon.com/dp/B07J9KZ4L4))
 
 
 
