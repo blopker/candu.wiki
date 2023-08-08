@@ -10,9 +10,17 @@ Currently, we are working to reverse engineer the CAN bus protocols on the bike.
 
 ### Prototype 1 - Arduino / MCP2515
 
-Bill of Materials:
+Hardware:
 * Arduino Uno R3 ([Amazon](https://www.amazon.com/SunFounder-Board-Arduino-ATMEGA328P-ATMEGA16U2/dp/B08353DL5P))
 * MCP2515 ([Amazon](https://www.amazon.com/dp/B07J9KZ4L4))
+
+IDE:
+* Arduino Web Editor ([link)](https://create.arduino.cc/editor))
+* Library: arduino-mcp2515
+* Library: arduino-canhacker
+
+Data Capture tool:
+* Canhacker
 
 
 ## Protocol notes
