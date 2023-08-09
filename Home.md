@@ -27,12 +27,15 @@ Data Capture tool:
 
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
 
+Super73 CAN Traffic Analysis
+(all Byte values expressed in 2-digit hexidecimal (00-FF)
 <table>
   <tr>
     <th>Msg ID</th>
     <th>Bytes</th>
     <th>Per (ms)</th>
     <th>Function</th>
+
     <th>B1</th>
     <th>B2</th>
     <th>B3</th>
@@ -48,6 +51,7 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
     <td>8</td>
     <td></td>
     <td>Range or ODO?</td>
+
     <td></td>
     <td></td>
     <td></td>
@@ -63,11 +67,76 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
     <td>5</td>
     <td>100</td>
     <td>Speed, Brake, ...</td>
-    <td>Speed LSB</td>
-    <td>Speed MSB</td>
+
+    <td>Speed LSB (00-FF)</td>
+    <td>Speed MSB (00-04?)</td>
     <td></td>
     <td></td>
     <td>Brake (60/64)</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+<tr>
+    <td>202</td>
+    <td>8</td>
+    <td>1000</td>
+    <td>?</td>
+
+    <td></td>
+    <td>(alternates 3F/40 while driving)</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+<tr>
+    <td>222</td>
+    <td>8</td>
+    <td>50</td>
+    <td>Throttle</td>
+
+    <td></td>
+    <td>Throttle posn (0x48-FF?)</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+<tr>
+    <td>300</td>
+    <td>8</td>
+    <td>100</td>
+    <td>Display feed</td>
+
+    <td>Drive Mode (00,01,02,03)</td>
+    <td></td>
+    <td>Headlamp sw (00/01)</td>
+    <td></td>
+    <td>Pedal Assist Sensitivity (00,0F,19,2D,64)</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+<tr>
+    <td>364a</td>
+    <td>8</td>
+    <td>100</td>
+    <td>..., brake, ...</td>
+
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>Brake state (00/40)</td>
     <td></td>
     <td></td>
     <td></td>
