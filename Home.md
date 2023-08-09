@@ -33,6 +33,8 @@ Sample Canhacker screen below.  Observing this type of display while operating v
 <img align=left src="https://github.com/blopker/candu/blob/main/230808%20trace%20001.png">
 <br>
 
+![Canhacker screen](https://github.com/blopker/candu/blob/main/230808%20trace%20001.png)
+
 Super73 CAN Traffic Analysis
 (all Byte values expressed in 2-digit hexidecimal (00-FF)
 <table>
