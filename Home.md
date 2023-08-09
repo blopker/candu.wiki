@@ -28,7 +28,7 @@ Data Capture tool:
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
 
 Sample Canhacker screen below.  Observing this type of display while operating various features of the bike is how we identified the meaning of many of the data bytes.
-<images src="https://github.com/blopker/candu/blob/main/230808%20trace%20001.png">
+<img src="https://github.com/blopker/candu/blob/main/230808%20trace%20001.png">
 
 Super73 CAN Traffic Analysis
 (all Byte values expressed in 2-digit hexidecimal (00-FF)
