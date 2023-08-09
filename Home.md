@@ -27,6 +27,11 @@ Data Capture tool:
 
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
 
+<table>
+  <tr><th>Msg ID</th><th>Bytes</th><th>Period</th><th>Function</th><th>B1</th></tr>
+
+</table>
+
 ## Hardware notes
 
 What hardware should we use? Some options: Arduino with a CAN shield, or a ESP32 using TWAI if feasible.
