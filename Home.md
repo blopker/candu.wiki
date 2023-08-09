@@ -141,6 +141,16 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 </table>
 
+<p>
+Data elements yet to locate in the CAN traffic:
+<ul>
+<li>battery voltage, battery temp
+<li>motor current, motor temp
+<li>pedal cadence, pedal crank torque
+<li>S73 Battery handshake
+<li> ...
+</ul>
+
 ## Hardware notes
 
 What hardware should we use? Some options: Arduino with a CAN shield, or a ESP32 using TWAI if feasible.
