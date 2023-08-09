@@ -29,10 +29,6 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
 
 Sample Canhacker screen below.  Observing this type of display while operating various features of the bike is how we identified the meaning of many of the data bytes.
 
-<br>
-<img align=left src="https://github.com/blopker/candu/blob/main/230808%20trace%20001.png">
-<br>
-
 ![Canhacker screen](https://github.com/blopker/candu/blob/main/230808%20trace%20001.png)
 
 Super73 CAN Traffic Analysis
