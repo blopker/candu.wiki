@@ -28,7 +28,35 @@ Data Capture tool:
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
 
 <table>
-  <tr><th>Msg ID</th><th>Bytes</th><th>Period</th><th>Function</th><th>B1</th></tr>
+  <tr>
+    <th>Msg ID</th>
+    <th>Bytes</th>
+    <th>Period</th>
+    <th>Function</th>
+    <th>B1</th>
+    <th>B2</th>
+    <th>B3</th>
+    <th>B4</th>
+    <th>B5</th>
+    <th>B6</th>
+    <th>B7</th>
+    <th>B8</th>
+  </tr>
+
+  <tr>
+    <td>200</td>
+    <td>8</td>
+    <td></td>
+    <td>Range or ODO?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
 
 </table>
 
