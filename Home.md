@@ -31,7 +31,7 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
   <tr>
     <th>Msg ID</th>
     <th>Bytes</th>
-    <th>Period</th>
+    <th>Per (ms)</th>
     <th>Function</th>
     <th>B1</th>
     <th>B2</th>
@@ -53,6 +53,21 @@ Reserved for notes about the CAN protocol on the bike. This will be a table of d
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>201</td>
+    <td>5</td>
+    <td>100</td>
+    <td>Speed, Brake, ...</td>
+    <td>Speed LSB</td>
+    <td>Speed MSB</td>
+    <td></td>
+    <td></td>
+    <td>Brake (60/64)</td>
     <td></td>
     <td></td>
     <td></td>
