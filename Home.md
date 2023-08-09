@@ -35,7 +35,6 @@ Super73 CAN Traffic Analysis
     <th>Bytes</th>
     <th>Per (ms)</th>
     <th>Function</th>
-
     <th>B1</th>
     <th>B2</th>
     <th>B3</th>
@@ -51,7 +50,6 @@ Super73 CAN Traffic Analysis
     <td>8</td>
     <td></td>
     <td>Range or ODO?</td>
-
     <td></td>
     <td></td>
     <td></td>
@@ -67,7 +65,6 @@ Super73 CAN Traffic Analysis
     <td>5</td>
     <td>100</td>
     <td>Speed, Brake, ...</td>
-
     <td>Speed LSB (00-FF)</td>
     <td>Speed MSB (00-04?)</td>
     <td></td>
@@ -83,7 +80,6 @@ Super73 CAN Traffic Analysis
     <td>8</td>
     <td>1000</td>
     <td>?</td>
-
     <td></td>
     <td>(alternates 3F/40 while driving)</td>
     <td></td>
@@ -99,7 +95,6 @@ Super73 CAN Traffic Analysis
     <td>8</td>
     <td>50</td>
     <td>Throttle</td>
-
     <td></td>
     <td>Throttle posn (0x48-FF?)</td>
     <td></td>
@@ -115,7 +110,6 @@ Super73 CAN Traffic Analysis
     <td>8</td>
     <td>100</td>
     <td>Display feed</td>
-
     <td>Drive Mode (00,01,02,03)</td>
     <td></td>
     <td>Headlamp sw (00/01)</td>
@@ -131,7 +125,6 @@ Super73 CAN Traffic Analysis
     <td>8</td>
     <td>100</td>
     <td>..., brake, ...</td>
-
     <td></td>
     <td></td>
     <td></td>
