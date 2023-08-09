@@ -27,7 +27,7 @@ Data Capture tool:
 
 Reserved for notes about the CAN protocol on the bike. This will be a table of devices on the bike with their known request and responses.
 
-Sample Canhacker screen below.  Observing this type of display while operating various features of the bike is how we identified the meaning of many of the data bytes.
+Sample Canhacker screen below.  Observing this type of display for changes while operating various features of the bike is how we located the data being changed and thus identified the meaning of many of the data bytes.
 
 ![Canhacker screen](https://github.com/blopker/candu/blob/main/230808%20trace%20001.png)
 
