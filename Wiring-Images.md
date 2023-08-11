@@ -1,5 +1,6 @@
 ## Comodule Diamond Display
 
+* [FCC ID 2AQHS-DMD3X DMD3X](https://electric.garden/comodule-ou-2aqhs/diamond-display-dmd3x) (Electric Garden user manual, internal and external photos, and more)
 * [Diamond Display: small device but huge effect](https://www.comodule.com/blog/display-s-small-device-huge-effect) (manufacturer whitepaper)
 * [Comodule Companion App](https://www.comodule.com/software) (manufacturer whitepaper)
 
