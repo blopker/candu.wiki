@@ -1,11 +1,13 @@
-## Diamond board (screen)
+## Comodule Diamond Display
+
+* [Diamond Display: small device but huge effect](https://www.comodule.com/blog/display-s-small-device-huge-effect) (manufacturer whitepaper)
+* [Comodule Companion App](https://www.comodule.com/software) (manufacturer whitepaper)
 
 ![diamond-back](https://github.com/blopker/candu/assets/757503/daa8bed8-6f48-4a21-9d31-8c1117d4060b)
 Back of the diamond board
 
 ![diamond-front](https://github.com/blopker/candu/assets/757503/e82bde3d-f453-48db-a8a0-cc37555f5f39)
 Front of the diamond board
-
 
 ## Battery
 
