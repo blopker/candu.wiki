@@ -14,3 +14,8 @@ Front of the diamond board
 ![connector-open](https://github.com/blopker/candu/assets/757503/9c32be45-636a-4ad5-9914-04a7e2fed2d4)
 ![connector-back](https://github.com/blopker/candu/assets/757503/1b72009b-01a2-4b12-a9f3-a1e4f07dcf80)
 ![connector-pins](https://github.com/blopker/candu/assets/757503/60b0f5ea-19c6-400f-8cef-13bd24a6467b)
+
+## Controller
+
+![controller-rx](https://github.com/blopker/candu/assets/757503/6de5c454-ce28-410f-83ab-9b7a89faa482)
+RX controller 
