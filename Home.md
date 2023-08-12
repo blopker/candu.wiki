@@ -169,24 +169,24 @@ Programming will likely be in C, or MicroPython if we can get it working.
 
 Basically emulate SuperDuper behavior in hardware - remember and automatically re-assert rider's preferred Drive Mode and PAS level after a bike powercycle.  Allow simple set, and option for lock.
 
-## Stock Battery Spoofing
+### Stock Battery Spoofing
 
 Emulate the stock S73 battery handshake when stock battery not present, enabling rider to replace stock battery with aftermarket battery that does not send the S73 handshake and yet S73 controller still happy and lets bike operate.
 
-## Flight Data Recorder, for analysis or diagnostics
+### Flight Data Recorder, for analysis or diagnostics
 
-## Parental Speed Governor
+### Parental Speed Governor
 
-## "Fuel" Economy Display
+### "Fuel" Economy Display
 
-## Cruise control / adaptive cruise
+### Cruise control / adaptive cruise
 
-## Wheelie Controls
+### Wheelie Controls
 
 Anti-wheelie option - retard power when angle sensor detects bike is doing an unintentional wheelie.  Not sure if bike includes an angle sensor so we'd likely have to add this to our hardware.  Other challenge is knowing the difference between a wheelie and just 2-wheel driving on an inclined surface.
 
 Wheelie-assist - use angle sensor (see note above about having to add one) to automatically vary the power supplied to the motor to maintain bike in a wheelie balance, like a Segway.  To accelerate/decelerate, user would lean forward/back.  Nutty idea but maybe.
 
-## Security Lo-Jack Capability (theft deterrent, locator)
+### Security Lo-Jack Capability (theft deterrent, locator)
 
-## Remote Firmware Update capability / Remote diagnostics
+### Remote Firmware Update capability / Remote diagnostics
