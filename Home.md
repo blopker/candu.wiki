@@ -269,24 +269,6 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>"RS" might mean the R/S model platform</td>
 </tr>
 
-<tr>
-    <td>Batt</td>
-    <td>411</td>
-    <td>8</td>
-    <td>4247</td>
-    <td></td>
-    <td>30</td>
-    <td>36</td>
-    <td>30</td>
-    <td>32</td>
-    <td>35</td>
-    <td>36</td>
-    <td>52</td>
-    <td>53</td>
-
-    <td></td>
-    <td></td>
-</tr>
 
 <tr>
     <td>Batt</td>
