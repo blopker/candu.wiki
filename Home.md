@@ -104,7 +104,43 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
-  </tr>
+</tr>
+
+<tr>
+    <td>Cont</td>
+    <td>210</td>
+    <td>0</td>
+    <td>31835</td>
+    <td></td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td></td>
+    <td>Appeared during disp bench test, not conn to bike</td>
+</tr>
+
+<tr>
+    <td>Cont</td>
+    <td>211</td>
+    <td>0</td>
+    <td>31836</td>
+    <td></td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td></td>
+    <td>Appeared during disp bench test, not conn to bike</td>
+</tr>
 
 <tr>
     <td>Cont</td>
