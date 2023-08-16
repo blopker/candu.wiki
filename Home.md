@@ -33,7 +33,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 ### Super73 CAN Traffic Analysis
 (all Byte values expressed in 2-digit hexidecimal (00-FF)
-<table width="100%" style="margin: -1px;">
+<table width="100%">
   <tr>
     <th>Source</th>
     <th>Msg ID</th>
@@ -53,7 +53,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
-    <td></td>
+    <td>(not disp)</td>
     <td>200</td>
     <td>8</td>
     <td></td>
@@ -71,7 +71,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
-    <td></td>
+    <td>(not disp)</td>
     <td>201</td>
     <td>5</td>
     <td>100</td>
@@ -89,7 +89,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
-    <td></td>
+    <td>(not disp)</td>
     <td>202</td>
     <td>8</td>
     <td>1000</td>
@@ -107,7 +107,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
-    <td></td>
+    <td>(not disp)</td>
     <td>222</td>
     <td>8</td>
     <td>50</td>
@@ -143,11 +143,48 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
+    <td>Battery</td>
+    <td>400</td>
+    <td>8</td>
     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+
+<tr>
+    <td>Battery</td>
+    <td>410</td>
+    <td>8</td>
+    <td>4249</td>
+    <td>Battery mfg date code?</td>
+    <td>53</td>
+    <td>37</td>
+    <td>33</td>
+    <td>2d</td>
+    <td>32</td>
+    <td>32</td>
+    <td>30</td>
+    <td>39</td>
+    <td>S73-2209</td>
+    <td>"S73" is obvious enough.  "2209" maybe is Sept 2022?  Battery was purchased new in July 2023</td>
+</tr>
+
+<tr>
+    <td>Battery</td>
     <td>411</td>
     <td>8</td>
     <td>30491</td>
-    <td>Bike model?</td>
+    <td>Battery platform?</td>
     <td>30</td>
     <td>36</td>
     <td>30</td>
@@ -157,12 +194,12 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>52</td>
     <td>53</td>
     <td>060256RS</td>
-    <td>"RS" seems like "R Series"?</td>
+    <td>"RS" might mean the R/S model platform</td>
 </tr>
 
 
 <tr>
-    <td></td>
+    <td>(not disp)</td>
     <td>64a</td>
     <td>8</td>
     <td>100</td>
