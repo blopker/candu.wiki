@@ -302,7 +302,6 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>35</td>
     <td>30</td>
     <td>31</td>
-
     <td>0205V501</td>
     <td></td>
 </tr>
