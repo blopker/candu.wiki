@@ -111,7 +111,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>210</td>
     <td>0</td>
     <td>31835</td>
-    <td></td>
+    <td>Request msgID 210</td>
     <td>n/a</td>
     <td>n/a</td>
     <td>n/a</td>
@@ -121,9 +121,26 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>n/a</td>
     <td>n/a</td>
     <td></td>
-    <td>Appeared during disp bench test, not conn to bike</td>
+    <td>When Bytes=0, Disp is requesting Ctrl send msgID 210</td>
 </tr>
 
+<tr>
+    <td>Disp</td>
+    <td>210</td>
+    <td><font style=bold>8</font></td>
+    <td></td>
+    <td>Bike model code and mfg date?</td>
+    <td>53</td>
+    <td>37</td>
+    <td>33</td>
+    <td>52</td>
+    <td>58</td>
+    <td>5F</td>
+    <td>32</td>
+    <td>30</td>
+    <td>S73RX_20</td>
+    <td>When Bytes=0, Disp is requesting Ctrl send msgID 210</td>
+</tr>
 <tr>
     <td>Disp</td>
     <td>211</td>
@@ -139,7 +156,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>n/a</td>
     <td>n/a</td>
     <td></td>
-    <td>Appeared during disp bench test, not conn to bike</td>
+    <td>When Bytes=0, Disp is requesting Ctrl send msgID 211</td>
 </tr>
 
 <tr>
