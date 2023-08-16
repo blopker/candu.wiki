@@ -274,6 +274,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>411</td>
     <td>8</td>
     <td>4247</td>
+    <td></td>
     <td>30</td>
     <td>36</td>
     <td>30</td>
@@ -282,7 +283,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>36</td>
     <td>52</td>
     <td>53</td>
-    <td></td>
+
     <td></td>
     <td></td>
 </tr>
