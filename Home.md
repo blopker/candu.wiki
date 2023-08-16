@@ -33,7 +33,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 ### Super73 CAN Traffic Analysis
 (all Byte values expressed in 2-digit hexidecimal (00-FF)
-<table width="100%" style="margin: 0px;">
+<table width="100%" style="margin: -1px;">
   <tr>
     <th>Source</th>
     <th>Msg ID</th>
