@@ -107,7 +107,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
-    <td>Cont</td>
+    <td>Disp</td>
     <td>210</td>
     <td>0</td>
     <td>31835</td>
@@ -125,7 +125,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
-    <td>Cont</td>
+    <td>Disp</td>
     <td>211</td>
     <td>0</td>
     <td>31836</td>
@@ -165,7 +165,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>300</td>
     <td>8</td>
     <td>100</td>
-    <td>Display feed</td>
+    <td>Display stats</td>
     <td>Drive Mode (00,01,02,03)</td>
     <td></td>
     <td>Headlamp sw (00/01)</td>
@@ -176,7 +176,25 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
-  </tr>
+</tr>
+
+<tr>
+    <td>Disp</td>
+    <td>302</td>
+    <td>8</td>
+    <td>31834</td>
+    <td></td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td></td>
+    <td></td>
+</tr>
 
 <tr>
     <td>Batt</td>
