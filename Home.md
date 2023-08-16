@@ -34,7 +34,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 ### Super73 CAN Traffic Analysis
 <ul>
   <li>all frame data Byte values expressed in 2-digit hexidecimal (00-FF)
-  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.
+  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.  It's not clear whether Super73 honored this or not yet.
   <li>A frame with data length=0 is a "RemoTe Request" frame (RTR) and is requesting another node send that frame of that msgID but with a non-zero data length (i.e. some data)
 </ul>
 
@@ -116,7 +116,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>210</td>
     <td>0</td>
     <td>31835</td>
-    <td>Request msgID 210</td>
+    <td>Remote Request for frame 210</td>
     <td>n/a</td>
     <td>n/a</td>
     <td>n/a</td>
@@ -130,9 +130,9 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
-    <td>Disp</td>
+    <td>Ctrl</td>
     <td>210</td>
-    <td><font style=bold>8</font></td>
+    <td>8</td>
     <td></td>
     <td>Bike model code and mfg date?</td>
     <td>53</td>
@@ -144,14 +144,14 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>32</td>
     <td>30</td>
     <td>S73RX_20</td>
-    <td>This was Ctrl response to request for msgID 210</td>
+    <td>This was Ctrl response to remote request for msgID 210</td>
 </tr>
 <tr>
     <td>Disp</td>
     <td>211</td>
     <td>0</td>
     <td>31836</td>
-    <td></td>
+    <td>Remote Request for frame 211</td>
     <td>n/a</td>
     <td>n/a</td>
     <td>n/a</td>
@@ -162,6 +162,24 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>n/a</td>
     <td></td>
     <td>When Bytes=0, Disp is requesting Ctrl send msgID 211</td>
+</tr>
+
+<tr>
+    <td>Ctrl</td>
+    <td>211</td>
+    <td>8</td>
+    <td></td>
+    <td>Bike model code and mfg date?</td>
+    <td>30</td>
+    <td>36</td>
+    <td>30</td>
+    <td>33</td>
+    <td>30</td>
+    <td>31</td>
+    <td>30</td>
+    <td>36</td>
+    <td>06030106</td>
+    <td>This was Ctrl response to remote request for msgID 211</td>
 </tr>
 
 <tr>
@@ -180,7 +198,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
-  </tr>
+</tr>
 
 <tr>
     <td>Disp</td>
