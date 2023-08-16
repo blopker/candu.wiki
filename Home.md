@@ -238,7 +238,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>410</td>
     <td>8</td>
     <td>4249</td>
-    <td>Battery mfg date code?</td>
+    <td>Batt mfg date code?</td>
     <td>53</td>
     <td>37</td>
     <td>33</td>
@@ -286,6 +286,24 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>00</td>
     <td></td>
     <td></td>
+</tr>
+
+<tr>
+    <td>Batt</td>
+    <td>423</td>
+    <td>8</td>
+    <td>0</td>
+    <td></td>
+    <td>88</td>
+    <td>DD</td>
+    <td>88</td>
+    <td>DD</td>
+    <td>88</td>
+    <td>DD</td>
+    <td>88</td>
+    <td>DD</td>
+    <td></td>
+    <td>Strange..</td>
 </tr>
 
 <tr>
