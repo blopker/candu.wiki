@@ -293,7 +293,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>466</td>
     <td>8</td>
     <td>2124</td>
-    <td></td>
+    <td>FW vers?</td>
     <td>30</td>
     <td>32</td>
     <td>30</td>
@@ -303,7 +303,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>30</td>
     <td>31</td>
 
-    <td></td>
+    <td>0205V501</td>
     <td></td>
 </tr>
 
