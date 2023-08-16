@@ -1,4 +1,4 @@
-Welcome to the Booper wiki!
+Welcome to the CANdu wiki!
 
 ## Development progress
 
@@ -53,7 +53,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
-    <td>(not disp)</td>
+    <td>Cont</td>
     <td>200</td>
     <td>8</td>
     <td></td>
@@ -71,7 +71,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
-    <td>(not disp)</td>
+    <td>Cont</td>
     <td>201</td>
     <td>5</td>
     <td>100</td>
@@ -89,7 +89,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
-    <td>(not disp)</td>
+    <td>Cont</td>
     <td>202</td>
     <td>8</td>
     <td>1000</td>
@@ -107,7 +107,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
-    <td>(not disp)</td>
+    <td>Cont</td>
     <td>222</td>
     <td>8</td>
     <td>50</td>
@@ -125,7 +125,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
-    <td>Display</td>
+    <td>Disp</td>
     <td>300</td>
     <td>8</td>
     <td>100</td>
@@ -143,10 +143,82 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
-    <td>Battery</td>
+    <td>Batt</td>
     <td>400</td>
     <td>8</td>
+    <td>107</td>
     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>Batt</td>
+    <td>401</td>
+    <td>8</td>
+    <td>106</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>Batt</td>
+    <td>402</td>
+    <td>8</td>
+    <td>3183</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>Batt</td>
+    <td>403</td>
+    <td>8</td>
+    <td>3184</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>Batt</td>
+    <td>404</td>
+    <td>8</td>
+    <td>3183</td>
     <td></td>
     <td></td>
     <td></td>
@@ -162,7 +234,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 
 <tr>
-    <td>Battery</td>
+    <td>Batt</td>
     <td>410</td>
     <td>8</td>
     <td>4249</td>
@@ -180,7 +252,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
-    <td>Battery</td>
+    <td>Batt</td>
     <td>411</td>
     <td>8</td>
     <td>30491</td>
@@ -197,9 +269,63 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>"RS" might mean the R/S model platform</td>
 </tr>
 
+<tr>
+    <td>Batt</td>
+    <td>411</td>
+    <td>8</td>
+    <td>4247</td>
+    <td>30</td>
+    <td>36</td>
+    <td>30</td>
+    <td>32</td>
+    <td>35</td>
+    <td>36</td>
+    <td>52</td>
+    <td>53</td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 
 <tr>
-    <td>(not disp)</td>
+    <td>Batt</td>
+    <td>412</td>
+    <td>8</td>
+    <td>4247</td>
+    <td></td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>Batt</td>
+    <td>466</td>
+    <td>8</td>
+    <td>2124</td>
+    <td></td>
+    <td>30</td>
+    <td>32</td>
+    <td>30</td>
+    <td>35</td>
+    <td>56</td>
+    <td>35</td>
+    <td>30</td>
+    <td>31</td>
+
+    <td></td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>(not disp or batt)</td>
     <td>64a</td>
     <td>8</td>
     <td>100</td>
