@@ -48,6 +48,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <th>D6</th>
     <th>D7</th>
     <th>D8</th>
+    <td>ASCII</td>
+    <td>Note</td>
   </tr>
 
   <tr>
@@ -56,6 +58,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>8</td>
     <td></td>
     <td>Range or ODO?</td>
+    <td></td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -80,6 +84,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
+    <td></td>
   </tr>
 
 <tr>
@@ -90,6 +96,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>?</td>
     <td></td>
     <td>(alternates 3F/40 while driving)</td>
+    <td></td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -112,6 +120,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
+    <td></td>
   </tr>
 
 <tr>
@@ -128,11 +138,32 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
+    <td></td>
   </tr>
 
 <tr>
     <td></td>
-    <td>364a</td>
+    <td>411</td>
+    <td>8</td>
+    <td>30491</td>
+    <td>Bike model?</td>
+    <td>30</td>
+    <td>36</td>
+    <td>30</td>
+    <td>32</td>
+    <td>35</td>
+    <td>36</td>
+    <td>52</td>
+    <td>53</td>
+    <td>060256RS</td>
+    <td>"RS" seems like "R Series"?</td>
+</tr>
+
+
+<tr>
+    <td></td>
+    <td>64a</td>
     <td>8</td>
     <td>100</td>
     <td>..., brake, ...</td>
@@ -144,7 +175,9 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
-  </tr>
+    <td></td>
+    <td></td>
+</tr>
 
 </table>
 
