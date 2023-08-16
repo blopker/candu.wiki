@@ -134,7 +134,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>210</td>
     <td>8</td>
     <td></td>
-    <td>Bike model code and mfg date?</td>
+    <td>Bike model code and vers?</td>
     <td>53</td>
     <td>37</td>
     <td>33</td>
@@ -169,7 +169,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>211</td>
     <td>8</td>
     <td></td>
-    <td>Bike model code and mfg date?</td>
+    <td>?</td>
     <td>30</td>
     <td>36</td>
     <td>30</td>
