@@ -35,21 +35,23 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 (all Byte values expressed in 2-digit hexidecimal (00-FF)
 <table>
   <tr>
+    <th>Source</th>
     <th>Msg ID</th>
     <th>Bytes</th>
     <th>Per (ms)</th>
     <th>Function</th>
-    <th>B1</th>
-    <th>B2</th>
-    <th>B3</th>
-    <th>B4</th>
-    <th>B5</th>
-    <th>B6</th>
-    <th>B7</th>
-    <th>B8</th>
+    <th>D1</th>
+    <th>D2</th>
+    <th>D3</th>
+    <th>D4</th>
+    <th>D5</th>
+    <th>D6</th>
+    <th>D7</th>
+    <th>D8</th>
   </tr>
 
   <tr>
+    <td></td>
     <td>200</td>
     <td>8</td>
     <td></td>
@@ -65,6 +67,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
+    <td></td>
     <td>201</td>
     <td>5</td>
     <td>100</td>
@@ -80,6 +83,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
+    <td></td>
     <td>202</td>
     <td>8</td>
     <td>1000</td>
@@ -95,6 +99,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
+    <td></td>
     <td>222</td>
     <td>8</td>
     <td>50</td>
@@ -110,6 +115,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
+    <td>Display</td>
     <td>300</td>
     <td>8</td>
     <td>100</td>
@@ -125,6 +131,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
+    <td></td>
     <td>364a</td>
     <td>8</td>
     <td>100</td>
