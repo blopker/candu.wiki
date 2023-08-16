@@ -183,6 +183,24 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>Disp</td>
+    <td>212</td>
+    <td>0</td>
+    <td>22121</td>
+    <td>Remote Request for frame 212</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td>n/a</td>
+    <td></td>
+    <td>When Bytes=0, Disp is requesting Ctrl send msgID 212</td>
+</tr>
+
+<tr>
     <td>Cont</td>
     <td>222</td>
     <td>8</td>
