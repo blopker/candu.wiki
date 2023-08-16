@@ -32,12 +32,17 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 ![Canhacker screen](https://github.com/blopker/candu/blob/main/230808%20trace%20001.png)
 
 ### Super73 CAN Traffic Analysis
-(all Byte values expressed in 2-digit hexidecimal (00-FF)
+<ul>
+  <li>all frame data Byte values expressed in 2-digit hexidecimal (00-FF)
+  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.
+  <li>A frame with data length=0 is a "RemoTe Request" frame (RTR) and is requesting another node send that frame of that msgID but with a non-zero data length (i.e. some data)
+</ul>
+
 <table width="100%">
   <tr>
     <th>Source</th>
     <th>Msg ID</th>
-    <th>Bytes</th>
+    <th>Data Len</th>
     <th>Per (ms)</th>
     <th>Function</th>
     <th>D1</th>
@@ -139,7 +144,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>32</td>
     <td>30</td>
     <td>S73RX_20</td>
-    <td>When Bytes=0, Disp is requesting Ctrl send msgID 210</td>
+    <td>This was Ctrl response to request for msgID 210</td>
 </tr>
 <tr>
     <td>Disp</td>
