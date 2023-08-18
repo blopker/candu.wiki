@@ -495,6 +495,10 @@ Emulate the stock S73 battery handshake when stock battery not present, enabling
 
 ### Parental Speed Governor
 
+### Bike keep-awake
+
+When enabled, prevents bike battery from auto shutoff due to inactivity.  Optionally have a time limit on this that allows auto shutoff after a user specified period, effectively extending the stock auto shutoff threshhold.
+
 ### "Fuel" Economy Display
 
 ### Cruise control / adaptive cruise
