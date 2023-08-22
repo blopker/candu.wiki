@@ -507,6 +507,12 @@ When enabled, prevents bike battery from auto shutoff due to inactivity.  Option
 
 ### Security Lo-Jack Capability (theft deterrent, locator)
 
+* Disable bike when a known phone is not present (bluetooth).
+* Connect to open wifis and report IP and wifi SSID.
+* Add GPS module to get more accurate location info.
+* Add SIM + GPRS module for full time connectivity.
+* Embed Apple Tag.
+
 ### Wheelie Controls
 
 Anti-wheelie option - user selectable; retard power when angle sensor detects bike is doing an unintentional wheelie.  This is of course predicated on the ability to actually control motor power from outside the controller, e.g. if we can spoof (or intercept, either in data or physically) the throttle input.  Not sure if bike includes an angle sensor so we'd likely have to add this to our hardware.  Other challenge is knowing the difference between a wheelie and just 2-wheel driving on an inclined surface.  Possible solution is to trigger the retardation based upon rate of increase of bike angle, not strictly the angle itself.
