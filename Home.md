@@ -512,6 +512,7 @@ When enabled, prevents bike battery from auto shutoff due to inactivity.  Option
 * Add GPS module to get more accurate location info.
 * Add SIM + GPRS module for full time connectivity.
 * Embed Apple Tag.
+* Hide device in the battery case to make it harder to access.
 
 ### Wheelie Controls
 
