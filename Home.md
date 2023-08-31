@@ -40,6 +40,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <table width="100%">
   <tr>
+    <th>Model</th>
     <th>Source</th>
     <th>Msg ID</th>
     <th>Data Len</th>
@@ -58,6 +59,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
+    <td>R</td>
     <td>Cont</td>
     <td>200</td>
     <td>8</td>
@@ -76,6 +78,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
   <tr>
+    <td>R</td>
     <td>Cont</td>
     <td>201</td>
     <td>5</td>
@@ -94,6 +97,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   </tr>
 
 <tr>
+    <td>R</td>
     <td>Cont</td>
     <td>202</td>
     <td>8</td>
@@ -112,6 +116,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Disp</td>
     <td>210</td>
     <td>0</td>
@@ -130,6 +135,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Ctrl</td>
     <td>210</td>
     <td>8</td>
@@ -147,6 +153,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>This was Ctrl response to remote request for msgID 210</td>
 </tr>
 <tr>
+    <td>R</td>
     <td>Disp</td>
     <td>211</td>
     <td>0</td>
@@ -165,6 +172,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Ctrl</td>
     <td>211</td>
     <td>8</td>
@@ -183,6 +191,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Disp</td>
     <td>212</td>
     <td>0</td>
@@ -201,6 +210,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Cont</td>
     <td>222</td>
     <td>8</td>
@@ -219,6 +229,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Disp</td>
     <td>300</td>
     <td>8</td>
@@ -237,6 +248,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Disp</td>
     <td>302</td>
     <td>8</td>
@@ -255,6 +267,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>400</td>
     <td>8</td>
@@ -273,6 +286,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>401</td>
     <td>8</td>
@@ -291,6 +305,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>402</td>
     <td>8</td>
@@ -309,6 +324,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>403</td>
     <td>8</td>
@@ -327,6 +343,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>404</td>
     <td>8</td>
@@ -346,6 +363,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>410</td>
     <td>8</td>
@@ -364,6 +382,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>411</td>
     <td>8</td>
@@ -383,6 +402,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>412</td>
     <td>8</td>
@@ -401,6 +421,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>423</td>
     <td>8</td>
@@ -419,6 +440,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>Batt</td>
     <td>466</td>
     <td>8</td>
@@ -437,6 +459,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
+    <td>R</td>
     <td>(not disp or batt)</td>
     <td>64a</td>
     <td>8</td>
