@@ -477,7 +477,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
-    <td>R</td>
+    <td>R,S2</td>
     <td>Batt</td>
     <td>466</td>
     <td>8</td>
