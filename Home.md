@@ -380,6 +380,24 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>S73-2209</td>
     <td>"S73" is obvious enough.  "2209" maybe is Sept 2022?  Battery was purchased new in July 2023</td>
 </tr>
+<tr>
+    <td>S2</td>
+    <td>Batt</td>
+    <td>410</td>
+    <td>8</td>
+    <td>4239</td>
+    <td>Batt mfg date code?</td>
+    <td>53</td>
+    <td>37</td>
+    <td>33</td>
+    <td>2d</td>
+    <td>32</td>
+    <td>32</td>
+    <td>30</td>
+    <td>33</td>
+    <td>S73-2203</td>
+    <td>"S73" is obvious enough.  "2203" maybe is Mar 2022?</td>
+</tr>
 
 <tr>
     <td>R</td>
