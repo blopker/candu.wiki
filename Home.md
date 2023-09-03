@@ -525,7 +525,7 @@ Data elements yet to locate in the CAN traffic:
 <li>S73 Battery handshake
 <li>Battery BMS signals to the controller to reduce consumption when outside tolerances
 <li>Any unique comms that happen when bike goes into limp mode near end of range
-<li>Does the motor participate in CAN traffic?  User reports of light jolts to rear tire causing temporary power dropouts..
+<li><strike>Does the motor participate in CAN traffic?</strike>(no.. insufficient wires).  User reports of light jolts to rear tire causing temporary power dropouts..
 <li> ...
 </ul>
 
