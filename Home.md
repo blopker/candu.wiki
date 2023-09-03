@@ -315,12 +315,12 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
+    <td>BQ1 LSB</td>
+    <td>BQ1 </td>
+    <td>BQ1 MSB</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>D5-7 might be coulomb counting</td>
 </tr>
 
 <tr>
@@ -334,12 +334,12 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
+    <td>BQ2 LSB</td>
+    <td>BQ2</td>
+    <td>BQ2 MSB</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>D5-7 might be coulomb counting.</td>
 </tr>
 
 <tr>
@@ -519,6 +519,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 <p>
 Data elements yet to locate in the CAN traffic:
 <ul>
+<li>battery charge/discharge cycle counter
 <li><strike>battery voltage</strike>, battery temp
 <li>motor current, motor temp
 <li>pedal cadence, pedal crank torque
