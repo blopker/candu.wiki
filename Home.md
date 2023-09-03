@@ -405,7 +405,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>411</td>
     <td>8</td>
     <td>30491</td>
-    <td>Battery platform?</td>
+    <td>Battery platform? Handshake?</td>
     <td>30</td>
     <td>36</td>
     <td>30</td>
@@ -424,7 +424,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>411</td>
     <td>8</td>
     <td>4239</td>
-    <td>Battery platform?</td>
+    <td>Battery platform? Handshake?</td>
     <td>31</td>
     <td>31</td>
     <td>34</td>
@@ -463,7 +463,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>423</td>
     <td>8</td>
     <td>0</td>
-    <td></td>
+    <td>Handshake?</td>
     <td>88</td>
     <td>DD</td>
     <td>88</td>
@@ -473,7 +473,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>88</td>
     <td>DD</td>
     <td></td>
-    <td>Strange..</td>
+    <td>Strange, maybe part of handshake</td>
 </tr>
 
 <tr>
@@ -482,7 +482,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>466</td>
     <td>8</td>
     <td>2124</td>
-    <td>FW vers?</td>
+    <td>FW vers?  Handshake?</td>
     <td>30</td>
     <td>32</td>
     <td>30</td>
