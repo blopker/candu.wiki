@@ -272,13 +272,13 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>400</td>
     <td>8</td>
     <td>107</td>
-    <td>Batt SOC</td>
+    <td>Batt Charge status</td>
     <td></td>
     <td></td>
     <td>08=not charging, 0C=in transition, 8C=charging</td>
     <td>00=not charging, 80=charging</td>
     <td></td>
-    <td>% Charged (05=limp, 39=full(53.7v)</td>
+    <td>SOC?, odd scale (0x05=limping, 0x3A(58d)=full[54.0v]).  0x402-D1 has better scale</td>
     <td></td>
     <td></td>
     <td></td>
@@ -310,8 +310,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>402</td>
     <td>8</td>
     <td>3183</td>
-    <td></td>
-    <td></td>
+    <td>Battery State of Charge</td>
+    <td>SOC% (Maxes at 0x64 = 100d)</td>
     <td></td>
     <td></td>
     <td></td>
