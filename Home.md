@@ -33,8 +33,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 ### Super73 CAN Traffic Analysis
 <ul>
-  <li>all frame data Byte values expressed in 2-digit hexidecimal (00-FF)
-  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.  It's not clear whether Super73 honored this or not yet.
+  <li>all frame data Byte values (D1, D2, etc) expressed in 2-digit hexidecimal (00-FF), which is 8 bits.
+  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.  It's not clear whether Super73 honored this or not yet.  Observations so far show S73 CAN data is "small endian" (LSB to left, MSB to right)
   <li>A frame with data length=0 is a "RemoTe Request" frame (RTR) and is requesting another node send that frame of that msgID but with a non-zero data length (i.e. some data)
 </ul>
 
