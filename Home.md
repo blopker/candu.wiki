@@ -272,13 +272,13 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>400</td>
     <td>8</td>
     <td>107</td>
+    <td>Batt SOC</td>
     <td></td>
     <td></td>
     <td></td>
+    <td>00=not charging, 80=charging</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>% Charged (05=limp, 39=full(53.7v)</td>
     <td></td>
     <td></td>
     <td></td>
