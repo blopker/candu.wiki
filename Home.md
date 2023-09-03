@@ -519,7 +519,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 <p>
 Data elements yet to locate in the CAN traffic:
 <ul>
-<li><font strikethrough>battery voltage</font>, battery temp
+<li><strike>battery voltage</strike>, battery temp
 <li>motor current, motor temp
 <li>pedal cadence, pedal crank torque
 <li>S73 Battery handshake
