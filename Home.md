@@ -291,17 +291,17 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>401</td>
     <td>8</td>
     <td>106</td>
+    <td>Batt V, Batt Chg A</td>
+    <td>BV LSB</td>
+    <td>BV MSB</td>
+    <td></td>
+    <td></td>
+    <td>BchgA LSB</td>
+    <td>BchgA MSB</td>
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Value = (LSB + MSB*256)/1000</td>
 </tr>
 
 <tr>
