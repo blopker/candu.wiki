@@ -444,7 +444,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>412</td>
     <td>8</td>
     <td>4247</td>
-    <td></td>
+    <td>Error statuses (0=ok)?</td>
     <td>00</td>
     <td>00</td>
     <td>00</td>
