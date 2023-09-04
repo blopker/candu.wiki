@@ -478,7 +478,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <tr>
     <td>R,S2</td>
-    <td>Batt</td>
+    <td>Batt 3&4</td>
     <td>466</td>
     <td>8</td>
     <td>2124</td>
@@ -492,6 +492,25 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>30</td>
     <td>31</td>
     <td>0205V501</td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>R</td>
+    <td>Batt 2</td>
+    <td>466</td>
+    <td>8</td>
+    <td>2124</td>
+    <td>unknown</td>
+    <td>00</td>
+    <td>FF</td>
+    <td>00</td>
+    <td>00</td>
+    <td>00</td>
+    <td>33</td>
+    <td>30</td>
+    <td>30</td>
+    <td>.....300</td>
     <td></td>
 </tr>
 
