@@ -277,8 +277,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td>08=not charging, 0C=in transition, 8C=charging</td>
     <td>00=not charging, 80=charging</td>
-    <td></td>
     <td>SOC?, odd scale (0x05=limping, 0x3A(58d)=full[54.0v]).  0x402-D1 has better scale</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
