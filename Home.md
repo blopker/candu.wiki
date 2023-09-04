@@ -301,7 +301,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
-    <td>Value = (LSB + MSB*256)/1000</td>
+    <td>Value = (LSBd + MSBd*256)/1000</td>
 </tr>
 
 <tr>
@@ -348,17 +348,17 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>404</td>
     <td>8</td>
     <td>3183</td>
+    <td>Batt temp</td>
+    <td></td>
+    <td></td>
+    <td>Batt temp LSB</td>
+    <td>Batt temp MSB</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Temp (C) = (LSBd+MSBd*256)/10</td>
 </tr>
 
 
@@ -520,7 +520,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 Data elements yet to locate in the CAN traffic:
 <ul>
 <li>battery charge/discharge cycle counter
-<li><strike>battery voltage</strike>, battery temp
+<li><strike>battery voltage</strike>, <strike>battery temperature</strike>
 <li>motor current, motor temp
 <li>pedal cadence, pedal crank torque
 <li>S73 Battery handshake
