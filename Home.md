@@ -463,7 +463,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>423</td>
     <td>8</td>
     <td>0</td>
-    <td>Handshake?</td>
+    <td>Batt powering off</td>
     <td>88</td>
     <td>DD</td>
     <td>88</td>
@@ -473,7 +473,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>88</td>
     <td>DD</td>
     <td></td>
-    <td>Strange, maybe part of handshake</td>
+    <td>Sent when press power button to turn off, or if batt turns self off after charging or inactivity</td>
 </tr>
 
 <tr>
