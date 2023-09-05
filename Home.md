@@ -60,7 +60,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
   <tr>
     <td>R</td>
-    <td>Cont</td>
+    <td>Ctrl</td>
     <td>200</td>
     <td>8</td>
     <td></td>
@@ -79,7 +79,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
   <tr>
     <td>R</td>
-    <td>Cont</td>
+    <td>Ctrl</td>
     <td>201</td>
     <td>5</td>
     <td>100</td>
@@ -98,7 +98,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <tr>
     <td>R</td>
-    <td>Cont</td>
+    <td>Ctrl</td>
     <td>202</td>
     <td>8</td>
     <td>1000</td>
@@ -211,7 +211,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <tr>
     <td>R</td>
-    <td>Cont</td>
+    <td>Ctrl</td>
     <td>222</td>
     <td>8</td>
     <td>50</td>
@@ -516,7 +516,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <tr>
     <td>R</td>
-    <td>(not disp or batt)</td>
+    <td>Ctrl</td>
     <td>64a</td>
     <td>8</td>
     <td>100</td>
