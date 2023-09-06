@@ -541,6 +541,7 @@ Data elements yet to locate in the CAN traffic:
 <li>battery charge/discharge cycle counter
 <li><strike>battery voltage</strike>, <strike>battery temperature</strike>
 <li>motor current, motor temp
+<li>distance traveled (for odo)
 <li>pedal cadence, pedal crank torque
 <li>S73 Battery handshake
 <li>Battery BMS signals to the controller to reduce consumption when outside tolerances
