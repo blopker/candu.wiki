@@ -275,8 +275,8 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>Batt Charge status</td>
     <td></td>
     <td></td>
-    <td>Xition = !!(D3 & 0x04) typ: 08=not charging, 0C=in transition, 8C=charging</td>
-    <td>Charging = !!(D4 & 0x08) 00=not charging, 80=charging</td>
+    <td>Xition = !!(D3 & 0x04) [typ: 08=not charging, 0C=in transition, 8C=charging]</td>
+    <td>Charging = !!(D4 & 0x08) [typ: 00=not charging, 80=charging]</td>
     <td>SOC?, odd scale (0x05=limping, 0x3A(58d)=full[54.0v]).  0x402-D1 has better scale</td>
     <td></td>
     <td></td>
