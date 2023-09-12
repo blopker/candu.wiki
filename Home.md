@@ -363,40 +363,22 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 
 <tr>
-    <td>R</td>
+    <td>R/S2</td>
     <td>Batt</td>
     <td>410</td>
     <td>8</td>
     <td>4249</td>
-    <td>Batt mfg date code?</td>
-    <td>53</td>
-    <td>37</td>
-    <td>33</td>
-    <td>2d</td>
-    <td>32</td>
-    <td>32</td>
-    <td>30</td>
-    <td>39</td>
-    <td>S73-2209</td>
-    <td>"S73" is obvious enough.  "2209" maybe is Sept 2022?  Battery was purchased new in July 2023</td>
-</tr>
-<tr>
-    <td>S2</td>
-    <td>Batt</td>
-    <td>410</td>
-    <td>8</td>
-    <td>4239</td>
-    <td>Batt mfg date code?</td>
-    <td>53</td>
-    <td>37</td>
-    <td>33</td>
-    <td>2d</td>
-    <td>32</td>
-    <td>32</td>
-    <td>30</td>
-    <td>33</td>
-    <td>S73-2203</td>
-    <td>"S73" is obvious enough.  "2203" maybe is Mar 2022?</td>
+    <td>Batt SN 1/2</td>
+    <td>53 ("S")</td>
+    <td>37 ("7")</td>
+    <td>33 ("3")</td>
+    <td>2d ("-")</td>
+    <td>(y1)</td>
+    <td>(y2)</td>
+    <td>(m1)</td>
+    <td>(m2)</td>
+    <td>S73-2209 (for example)</td>
+    <td>Batt serial #, part 1 of 2.  Will match sticker on underside</td>
 </tr>
 
 <tr>
@@ -405,17 +387,17 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>411</td>
     <td>8</td>
     <td>30491</td>
-    <td>Battery platform? Handshake?</td>
-    <td>30</td>
-    <td>36</td>
-    <td>30</td>
-    <td>32</td>
-    <td>35</td>
-    <td>36</td>
-    <td>52</td>
-    <td>53</td>
-    <td>060256RS</td>
-    <td>"RS" might mean the R/S model platform</td>
+    <td>Batt SN 2/2</td>
+    <td>(d1)</td>
+    <td>(d2)</td>
+    <td>Seq1</td>
+    <td>Seq2</td>
+    <td>Seq3</td>
+    <td>Seq4</td>
+    <td>52 ("R")</td>
+    <td>53 ("S")</td>
+    <td>060256RS (for example)</td>
+    <td>Batt serial #, part 2 of 2.  Will match sticker on underside.  "RS" is maybe the Newport platform R and S2 series.</td>
 </tr>
 
 <tr>
