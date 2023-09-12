@@ -382,7 +382,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </tr>
 
 <tr>
-    <td>R</td>
+    <td>R/S2</td>
     <td>Batt</td>
     <td>411</td>
     <td>8</td>
@@ -399,26 +399,6 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>060256RS (for example)</td>
     <td>Batt serial #, part 2 of 2.  Will match sticker on underside.  "RS" is maybe the Newport platform R and S2 series.</td>
 </tr>
-
-<tr>
-    <td>S</td>
-    <td>Batt</td>
-    <td>411</td>
-    <td>8</td>
-    <td>4239</td>
-    <td>Battery platform? Handshake?</td>
-    <td>31</td>
-    <td>31</td>
-    <td>34</td>
-    <td>32</td>
-    <td>35</td>
-    <td>38</td>
-    <td>52</td>
-    <td>53</td>
-    <td>114258RS</td>
-    <td>"RS" might mean the R/S model platform</td>
-</tr>
-
 
 <tr>
     <td>R</td>
