@@ -526,17 +526,27 @@ Programming will likely be in C, or MicroPython if we can get it working.
 
 ## Backlog / Feature Wishlist
 
-### Drive Mode / PAS Persist
+### Drive Mode / PAS / Lighting Mode Persist
 
-Basically emulate SuperDuper behavior in hardware - remember and automatically re-assert rider's preferred Drive Mode and PAS level after a bike powercycle.  Allow simple set, and option for lock.
+Basically emulate SuperDuper behavior in hardware - remember and automatically re-assert rider's preferred Drive Mode, PAS level and Lighting state after a bike powercycle.  Allow simple set, and option for lock.
 
-### Stock Battery Spoofing
+### Lighting Control
 
-Emulate the stock S73 battery handshake when stock battery not present, enabling rider to replace stock battery with aftermarket battery that does not send the S73 handshake and yet S73 controller still happy and lets bike operate.
+Strobes - Turn continuous headlamp into a flashing headlamp for greater visibility.  Allow user to set flash frequency, duty cycle, different patterns, etc.  Variant: have an S.O.S. mode for emergency use.
+
+Auto Headlamp - automatically turn on headlamp based on time of day (e.g. dusk) or photosensor in proxy box.  (Note - should probably avoid any autoshutOFF for safety reasons)
+
+### Battery Related
+
+Stock Battery Spoofing - Emulate the stock S73 battery handshake when stock battery not present, enabling rider to replace stock battery with aftermarket battery that does not send the S73 handshake and yet S73 controller still happy and lets bike operate.
+
+Battery life extenders - Option to stop charging session when battery reaches 80% SOC (send shutdown frame): warning / notification when battery temp is low/high enough that it's shortening battery life; warning / notification when battery depleted and haven't recharged it in 24 hrs; etc.
 
 ### Flight Data Recorder, for analysis or diagnostics
 
 ### Parental Speed Governor
+
+Allow parent to set max bike speed lower than factory max.  Not sure what amount of control we have over this purely at CAN traffic level (e.g. throttle spoofing).  Easy but limited solution is force Drive Mode no higher than 2 (limits to 20 Mph), but relies on child not knowing how to defeat the proxy box (e.g. simply disconnect it).  Note: if throttle is depressed partway at time of bike startup this has the effect of limiting the speed to an arbitrary value (due to controller auto throttle calibration routine); maybe we can leverage this for purposes of effectively setting a max speed...
 
 ### Bike keep-awake
 
