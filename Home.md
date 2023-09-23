@@ -536,11 +536,15 @@ Strobes - Turn continuous headlamp into a flashing headlamp for greater visibili
 
 Auto Headlamp - automatically turn on headlamp based on time of day (e.g. dusk) or photosensor in proxy box.  (Note - should probably avoid any autoshutOFF for safety reasons)
 
-### Battery Related
+### Battery Control
 
 Stock Battery Spoofing - Emulate the stock S73 battery handshake when stock battery not present, enabling rider to replace stock battery with aftermarket battery that does not send the S73 handshake and yet S73 controller still happy and lets bike operate.
 
 Battery life extenders - Option to stop charging session when battery reaches 80% SOC (send shutdown frame): warning / notification when battery temp is low/high enough that it's shortening battery life; warning / notification when battery depleted and haven't recharged it in 24 hrs; etc.
+
+Battery stats - display things like voltage, SOC, SOH, batt temperature, range (our own improved estimate), batt serial no, batt total runtime hours / charge cycles (if avail, otherwise estimated.. note can store this specific to batt serial #)
+
+Point of no return - configurable SOC to show point of no return warning (e.g. 60%)
 
 ### Flight Data Recorder, for analysis or diagnostics
 
