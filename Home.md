@@ -574,7 +574,7 @@ When enabled, prevents bike battery from auto shutoff due to inactivity.  Option
 
 ### Security Lo-Jack Capability (theft deterrent, locator)
 
-* Disable bike when a known phone is not present (bluetooth).  (Note, would probably need a manual override code for situations where user's phone battery dies or user forgot / lost phone, preferably customizable so isn't same override code for all users)
+* Disable bike when a known phone is not present (bluetooth).  (Note, would probably need a manual override code for situations where user's phone battery dies or user forgot / lost phone, preferably customizable so isn't same override code for all users.  Also maybe allow a 2nd backup phone in case first phone not present, etc.  Also maybe NFC on keychain?)
 * Connect to open wifis and report IP and wifi SSID.
 * Add GPS module to get more accurate location info.
 * Add SIM + GPRS module for full time connectivity.
