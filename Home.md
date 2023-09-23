@@ -546,6 +546,14 @@ Battery stats - display things like voltage, SOC, SOH, batt temperature, range (
 
 Point of no return - configurable SOC to show point of no return warning (e.g. 60%)
 
+### App
+
+App based config - Given the number of Candu / proxy box configurable features possible, have an app (SuperDuper?) that manages the user preferences and updated them in the proxy box.
+
+App as display - rather than (or in addition to) an expensive hardware display, let the remote app serve as live display (user puts phone in bike mount).
+
+SuperDuper cross marketing - once Candu is available, update SuperDuper to show user a  notification that Candu exists (one time, or periodic / don't show again option).
+
 ### Flight Data Recorder, for analysis or diagnostics
 
 ### Parental Speed Governor
