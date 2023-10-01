@@ -216,10 +216,10 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>8</td>
     <td>50</td>
     <td>Throttle</td>
-    <td></td>
-    <td>Throttle posn (0x48-FF?)</td>
-    <td></td>
-    <td></td>
+    <td>Throttle at startup LSB</td>
+    <td>Throttle at startup MSB</td>
+    <td>Throttle current LSB</td>
+    <td>Throttle current MSB</td>
     <td></td>
     <td></td>
     <td></td>
