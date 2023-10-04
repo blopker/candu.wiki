@@ -563,6 +563,8 @@ SuperDuper cross marketing - once Candu is available, update SuperDuper to show 
 
 ### Flight Data Recorder, for analysis or diagnostics
 
+Should be optional (opt-in, for privacy reasons).  Store ride log data (either raw CAN frames, or some derived set of signals) to internal mem card, upload to phone app after ride.  Optionally allow rider to review and maybe even annotate if planning to send for support (this would require some coding effort), then allow rider to submit ride log to Candu support for help or because Candu devs asked for data for our own analysis/product improvement purposes.
+
 ### Parental Speed Governor
 
 Allow parent to set max bike speed lower than factory max.  Not sure what amount of control we have over this purely at CAN traffic level (e.g. throttle spoofing).  Easy but limited solution is force Drive Mode no higher than 2 (limits to 20 Mph), but relies on child not knowing how to defeat the proxy box (e.g. simply disconnect it).  Note: if throttle is depressed partway at time of bike startup this has the effect of limiting the speed to an arbitrary value (due to controller auto throttle calibration routine); maybe we can leverage this for purposes of effectively setting a max speed...
