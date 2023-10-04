@@ -528,7 +528,13 @@ Programming will likely be in C, or MicroPython if we can get it working.
 
 ### Drive Mode / PAS / Lighting Mode Persist
 
-Basically emulate SuperDuper behavior in hardware - remember and automatically re-assert rider's preferred Drive Mode, PAS level and Lighting state after a bike powercycle.  Allow simple set, and option for lock.
+Basically emulate SuperDuper behavior in hardware - remember and automatically re-assert rider's preferred Drive Mode, PAS level and Lighting state after a bike power cycle.  Allow simple set, and option for lock.
+
+Considerations:
+<ul>
+<li>how would the hardware store the user's preference (in flash mem, mem card, etc) and if flash mem, there are typically a limited number of overwrites (in the thousands, but potentially reachable) before that flash mem is "worn out".
+<li>Should include a "boss key" to quickly reset drive mode to mode 1 or 2 (for when stopped by "the fuzz" in a country where one can't legally operate on public roads in drive mode 3 or 4).  Note that given the behavior of the "drive mode persist" feature, simply powering the bike off and on (which is how riders solve this problem today) won't work.
+</ul>
 
 ### Lighting Control
 
