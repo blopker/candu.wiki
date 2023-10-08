@@ -282,7 +282,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td></td>
     <td></td>
     <td></td>
-    <td>When BMS blocks pwr flow, D3/D4 = 00/10. Block removed @35s = 08/00</td>
+    <td>When BMS blocks pwr flow, D3/D4 = 00/10. Block removed @35s = 08/00. So, BMS unblock = !!(D3 & 0x08), block = !!(D4 & 0x10)</td>
 </tr>
 
 <tr>
