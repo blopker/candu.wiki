@@ -272,7 +272,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>400</td>
     <td>8</td>
     <td>107</td>
-    <td>Batt Charge status</td>
+    <td>Batt input/output status</td>
     <td></td>
     <td></td>
     <td>Bit flags<ul><li>".... 1..." = Output allow<li>".... .1.." = Charge enable<li>"1... ...." = Charging</ul></td>
