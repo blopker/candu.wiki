@@ -275,14 +275,14 @@ Sample Canhacker screen below.  Observing this type of display for changes while
     <td>Batt Charge status</td>
     <td></td>
     <td></td>
-    <td><ul><li>Flags<li>".... .1.." = Charge ready<li>"1... ...." = Charging</ul></td>
-    <td>Flags. "1... ...." = Charging</td>
+    <td>Bit flags<ul><li>".... 1..." = Output allow<li>".... .1.." = Charge enable<li>"1... ...." = Charging</ul></td>
+    <td>Bit flags<ul><li>"1... ...." = Charging<li>"...1 ...." Output disallow</ul></td>
     <td>SOC?, odd scale (0x05=limping, 0x3A(58d)=full[54.0v]).  Frame 0x402-D1 has better scale</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
-    <td>When BMS blocks pwr flow, D3/D4 = 00/10. Block removed @35s = 08/00. So, BMS unblock = !!(D3 & 0x08), block = !!(D4 & 0x10)</td>
+    <td>D3/D4 are bitwise ORs of bit flags.  E.g. Normal state: 08/00.  Charging: 8C/80 .  BMS block: 00/10 (removed @35s)</td>
 </tr>
 
 <tr>
