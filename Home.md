@@ -561,6 +561,18 @@ App as display - rather than (or in addition to) an expensive hardware display, 
 
 SuperDuper cross marketing - once Candu is available, update SuperDuper to show user a  notification that Candu exists (one time, or periodic / don't show again option).
 
+### Display stats (if display implemented)
+
+## Odometer
+
+The stock Super73 diamond display is notorious for randomly resetting it's odometer (typ. between 1500 and 2500 mi).  We could keep our own odometer without the annoying resets.
+
+Would need to allow user to set the value for when first put on bike.
+
+Could also implement trip odometers.
+
+
+
 ### Flight Data Recorder, for analysis or diagnostics
 
 Should be optional (opt-in, for privacy reasons).  Store ride log data (either raw CAN frames, or some derived set of signals) to internal mem card, upload to phone app after ride.  Optionally allow rider to review and maybe even annotate if planning to send for support (this would require some coding effort), then allow rider to submit ride log to Candu support for help or because Candu devs asked for data for our own analysis/product improvement purposes.
