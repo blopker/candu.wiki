@@ -621,7 +621,9 @@ Wheelie-assist - use angle sensor (see note above about having to add one) to au
     </Ul>
   <Li>Battery is Super73 brand? (Except S1 which allows aftermarket batt)
   <Li>Diamond display comes on?
-    <Ul>if not.. battery may be in sleep/safe mode.  To reset battery: remove battery from bike, turn battery on and leave on for a 60 seconds, put battery back on bike and try again.
+    <Ul>
+    <Li>if not.. is battery fully seated in battery bracket?  Nose of battery and bracket should be flush.
+    <Li>battery may be in sleep/safe mode.  To reset battery: remove battery from bike, turn battery on and leave on for a 60 seconds, put battery back on bike and try again.
     </Ul>
   <Li>Display SOC ring shows > 25%?
     <Ul>
