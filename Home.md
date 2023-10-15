@@ -609,10 +609,10 @@ Anti-wheelie option - user selectable; retard power when angle sensor detects bi
 Wheelie-assist - use angle sensor (see note above about having to add one) to automatically vary the power supplied to the motor to maintain bike in a wheelie balance, like a Segway.  To accelerate/decelerate, user would lean forward/back.  Nutty idea but maybe.
 
 
-### Diagnostics
+## Diagnostics
 
 <Ul>
-<Li>Bike won't go
+<Li>### Bike won't go
   <Ul>
   <Li>Battery on bike, power on
   <Li>power button illuminates?
