@@ -609,5 +609,30 @@ Anti-wheelie option - user selectable; retard power when angle sensor detects bi
 Wheelie-assist - use angle sensor (see note above about having to add one) to automatically vary the power supplied to the motor to maintain bike in a wheelie balance, like a Segway.  To accelerate/decelerate, user would lean forward/back.  Nutty idea but maybe.
 
 
+### Diagnostics
+
+<Ul>
+<Li>Bike won't go
+  <Ul>
+  <Li>Battery on bike, power on
+  <Li>power button illuminates?
+    <Ul>
+    <Li>If not... (Tbd)
+    </Ul>
+  <Li>Battery is Super73 brand? (Except S1 which allows aftermarket batt)
+  <Li>Diamond display comes on?
+    <Ul>if not.. battery may be in sleep/safe mode.  To reset battery: remove battery from bike, turn battery on and leave on for a 60 seconds, put battery back on bike and try again.
+    </Ul>
+  <Li>Display SOC ring shows > 25%?
+    <Ul>
+    <Li>If below 25%, bike likely in limp mode. You can limp home by pressing throttle all the way down and releasing repeatedly.
+    </Ul>
+  <Li>Throttle was not depressed at time of power on? (If so, will limit throttle range.  Turn battery off and on again and make sure throttle is not depressed at startup)
+  <Li>Brake lever not depressed?  (Try disconnecting brake lever sensors)
+  <Li>All wiring connections solid?
+  </Ul>
+
+</Ul>
+
 
 
