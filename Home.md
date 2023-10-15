@@ -638,6 +638,9 @@ Wheelie-assist - use angle sensor (see note above about having to add one) to au
   <Li>If recent firmware, note that Drive Mode now resets to 2 at power-on.  Back to the app to set it higher.  Note 3rd party app SuperDuper helps keep Drive Mode at your preferred setting despite bike's Drive Mode reset behavior.
   </Ul>
 <Li>Brakes squeal
+  <Ul>
+  <Li>tbd
+  </Ul>
 </Ul>
 
 
