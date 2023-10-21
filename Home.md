@@ -38,7 +38,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
   <li>A frame with data length=0 is a "RemoTe Request" frame (RTR) and is requesting another node send that frame of that msgID but with a non-zero data length (i.e. some data)
 </ul>
 
-(Traffic Analysis Table moved into an Excel file.. will upload to GitHub and link here shortly.. PAS)
+_**(Traffic Analysis Table moved into an Excel file.. will upload to GitHub and link here shortly.. PAS)**_
 
 <p>
 Data elements yet to locate in the CAN traffic:
