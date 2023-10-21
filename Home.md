@@ -40,7 +40,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <table>
 <tr><td>
-_**(Traffic Analysis Table moved into an Excel file.. will upload to GitHub and link here shortly.. PAS)**_
+(Traffic Analysis Table being moved into an Excel file.. will upload to GitHub and link here shortly.. PAS)
 </td></tr>
 </table>
 
