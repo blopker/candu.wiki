@@ -40,7 +40,7 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 
 <table>
 <tr><td>
-(Traffic Analysis Table being moved into an Excel file.. will upload to GitHub and link here shortly.. PAS)
+(Traffic Analysis Table is now an Excel file, uploaded to GitHub <a href="https://github.com/blopker/candu/blob/main/S73%20CAN%20Traffic%20Analysis.xlsx">here</a>)
 </td></tr>
 </table>
 
