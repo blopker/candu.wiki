@@ -53,7 +53,7 @@ Data elements yet to locate in the CAN traffic:
 <li><strike>motor current, motor temp</strike>
 <li>distance traveled (for odo)
 <li><strike>pedal cadence</strike>, pedal crank torque
-<li>S73 Battery handshake (likely frames 410+411, 466, or some combination)
+<li>S73 Battery handshake (likely frames 410+411, maybe 466)
 <li>Battery BMS signals to the controller to reduce consumption when outside tolerances (likely the already identified voltage and current parameters)
 <li>Any unique comms that happen when bike goes into limp mode near end of range (working on it...)
 <li><strike>Does the motor participate in CAN traffic?</strike>(no.. insufficient wires).  User reports of light jolts to rear tire causing temporary power dropouts..
