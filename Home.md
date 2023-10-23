@@ -32,11 +32,6 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 ![Canhacker screen](https://github.com/blopker/candu/blob/main/230808%20trace%20001.png)
 
 ### Super73 CAN Traffic Analysis
-<ul>
-  <li>all frame data Byte values (D1, D2, etc) expressed in 2-digit hexidecimal (00-FF), which is 8 bits.
-  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.  It's not clear whether Super73 honored this or not yet.  Observations so far show S73 CAN data is "small endian" (LSB to left, MSB to right)
-  <li>A frame with data length=0 is a "RemoTe Request" frame (RTR) and is requesting another node send that frame of that msgID but with a non-zero data length (i.e. some data)
-</ul>
 
 <table>
 <tr><td>
@@ -44,17 +39,23 @@ Sample Canhacker screen below.  Observing this type of display for changes while
 </td></tr>
 </table>
 
+<ul>
+  <li>all frame data Byte values (D1, D2, etc) expressed in 2-digit hexidecimal (00-FF), which is 8 bits.
+  <li>CAN frame data is by definition "big endian".. more significant bytes are first.  However it's really up to the system designer whether to honor this.  It's not clear whether Super73 honored this or not yet.  Observations so far show S73 CAN data is "small endian" (LSB to left, MSB to right)
+  <li>A frame with data length=0 is a "RemoTe Request" frame (RTR) and is requesting another node send that frame of that msgID but with a non-zero data length (i.e. some data)
+</ul>
+
 <p>
 Data elements yet to locate in the CAN traffic:
 <ul>
 <li>battery charge/discharge cycle counter
 <li><strike>battery voltage</strike>, <strike>battery temperature</strike>
-<li>motor current, motor temp
+<li><strike>motor current, motor temp</strike>
 <li>distance traveled (for odo)
-<li>pedal cadence, pedal crank torque
-<li>S73 Battery handshake
-<li>Battery BMS signals to the controller to reduce consumption when outside tolerances
-<li>Any unique comms that happen when bike goes into limp mode near end of range
+<li><strike>pedal cadence</strike>, pedal crank torque
+<li>S73 Battery handshake (likely frames 410+411, 466, or some combination)
+<li>Battery BMS signals to the controller to reduce consumption when outside tolerances (likely the already identified voltage and current parameters)
+<li>Any unique comms that happen when bike goes into limp mode near end of range (working on it...)
 <li><strike>Does the motor participate in CAN traffic?</strike>(no.. insufficient wires).  User reports of light jolts to rear tire causing temporary power dropouts..
 <li> ...
 </ul>
