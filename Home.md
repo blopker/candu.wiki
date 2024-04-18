@@ -149,6 +149,7 @@ When enabled, prevents bike battery from auto shutoff due to inactivity.  Option
 * Add SIM + GPRS module for full time connectivity.
 * Embed Apple Tag.
 * Hide device in the battery case to make it harder to access.
+* Consider inserting module between controller and rest of bike rather than between display and rest of bike.  This would enable immobilizing bike by interrupting battery handshake when valid owner phone/key/fob not present.
 
 ### Wheelie Controls
 
